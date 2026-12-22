@@ -1,37 +1,30 @@
-<div align="center">
+# Dyhia Bouadi
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+reliable+data+pipelines+%F0%9F%9A%80;Passionate+about+Data+%26+Cloud;Always+learning%2C+always+building+%E2%9C%A8;Open+to+collaborate+on+cool+projects+%F0%9F%91%AF" alt="Typing SVG" />
+**Data Engineer** | Azure | Databricks | PySpark | Data Modeling
 
-</div>
+I design and build reliable data pipelines and cloud data platforms. I turn raw data into clean, trusted and useful data for analytics and reporting.
 
-## About Me
+I am open to Data Engineering roles and to collaboration on data and cloud projects.
 
-```python
-class Dyhia:
-    name     = "Dyhia Bouadi"
-    role     = ["Data Engineer", "Cloud Enthusiast"]
-    location = "🌍 USA"
+## Skills
 
-    def mission(self):
-        return "Turning raw data into clean, reliable and useful insights "
-
-    def currently(self):
-        return {
-            "skills"   : ["PySpark", "Databricks", "Azure Data Factory", "Data Modeling"],
-            "building" : "Something awesome... 👀",
-            "open_to"  : "Data Engineering roles and collaborations on data & cloud projects "
-        }
-```
+| Area | Tools |
+| --- | --- |
+| Cloud | Azure, Azure Data Factory, ADLS Gen2 |
+| Data Processing | Databricks, PySpark, Delta Lake, Spark Declarative Pipelines |
+| Data Warehousing | Snowflake, dbt, Star Schema, Medallion Architecture |
+| Reporting | Power BI |
+| Languages | Python, SQL |
 
 ## Tech Stack
 
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 ![Delta Lake](https://img.shields.io/badge/Delta_Lake-00ADD4?style=for-the-badge&logo=delta&logoColor=white)
-![Azure Data Factory](https://img.shields.io/badge/Data_Factory-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Data Factory](https://img.shields.io/badge/Data_Factory-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
